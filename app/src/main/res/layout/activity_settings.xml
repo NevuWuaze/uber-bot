@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <EditText
+            android:id="@+id/input_fuel_consumption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Consumo de combustible (L/100km)"
+            android:inputType="numberDecimal" />
+
+        <EditText
+            android:id="@+id/input_fuel_price"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Precio del combustible (DOP por litro)"
+            android:inputType="numberDecimal" />
+
+        <EditText
+            android:id="@+id/input_cost_per_km"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Costo fijo por km (DOP)"
+            android:inputType="numberDecimal" />
+
+        <EditText
+            android:id="@+id/input_tolls"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Peajes (DOP)"
+            android:inputType="numberDecimal" />
+
+        <EditText
+            android:id="@+id/input_maintenance"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Mantenimiento (DOP)"
+            android:inputType="numberDecimal" />
+
+        <EditText
+            android:id="@+id/input_uber_commission"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Comisión Uber (%)"
+            android:inputType="numberDecimal" />
+
+        <Button
+            android:id="@+id/button_save"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Guardar configuración"
+            android:layout_marginTop="24dp" />
+
+    </LinearLayout>
+</ScrollView>
